@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#e7e1d8" />
+    <title>Morrow — Modern Goods</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">Complimentary shipping on orders over $100</div>
+
+    <header class="header">
+      <a class="brand" href="#" aria-label="Morrow home">MORROW</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#shop">Shop</a>
+        <a href="#collections">Collections</a>
+        <a href="#story">Our story</a>
+      </nav>
+      <div class="actions">
+        <button class="icon-button" type="button" aria-label="Search" id="searchButton">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+        </button>
+        <button class="cart-button" type="button" id="cartButton">Bag <span id="cartCount">0</span></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="collections">
+        <div class="hero-copy">
+          <p class="eyebrow">Spring / Summer 2026</p>
+          <h1>Objects for<br /><em>slow living.</em></h1>
+          <p class="hero-description">Considered essentials for the everyday—made with natural materials and designed to last.</p>
+          <a class="text-link" href="#shop">Explore the collection <span>↗</span></a>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=85" alt="Warm neutral interior with sculptural furniture" />
+          <span class="image-caption">The Ojai Collection</span>
+        </div>
+      </section>
+
+      <section class="shop-section" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Curated goods</p>
+            <h2>New arrivals</h2>
+          </div>
+          <div class="filter-list" aria-label="Product filters">
+            <button class="filter active" type="button" data-filter="all">All</button>
+            <button class="filter" type="button" data-filter="home">Home</button>
+            <button class="filter" type="button" data-filter="textile">Textiles</button>
+          </div>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card" data-category="home">
+            <div class="product-image-wrap">
+              <span class="badge">New</span>
+              <button class="wishlist" type="button" aria-label="Add Sand Vessel to wishlist">♡</button>
+              <img src="https://images.unsplash.com/photo-1615800002234-05c4d488696c?auto=format&fit=crop&w=800&q=85" alt="Sculptural sand colored ceramic vessel" />
+              <button class="quick-add" type="button" data-name="Sand Vessel" data-price="86">Quick add</button>
+            </div>
+            <div class="product-info"><div><h3>Sand Vessel</h3><p>Hand-finished ceramic</p></div><span>$86</span></div>
+          </article>
+
+          <article class="product-card" data-category="textile">
+            <div class="product-image-wrap">
+              <button class="wishlist" type="button" aria-label="Add Linen Throw to wishlist">♡</button>
+              <img src="https://images.unsplash.com/photo-1583845112203-454c1f1cce9c?auto=format&fit=crop&w=800&q=85" alt="Soft neutral linen throw on a chair" />
+              <button class="quick-add" type="button" data-name="Linen Throw" data-price="148">Quick add</button>
+            </div>
+            <div class="product-info"><div><h3>Linen Throw</h3><p>Washed European flax</p></div><span>$148</span></div>
+          </article>
+
+          <article class="product-card" data-category="home">
+            <div class="product-image-wrap">
+              <span class="badge">Low stock</span>
+              <button class="wishlist" type="button" aria-label="Add Oak Tray to wishlist">♡</button>
+              <img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=800&q=85" alt="Minimal wooden tray in a neutral room" />
+              <button class="quick-add" type="button" data-name="Oak Catchall" data-price="72">Quick add</button>
+            </div>
+            <div class="product-info"><div><h3>Oak Catchall</h3><p>Solid FSC-certified oak</p></div><span>$72</span></div>
+          </article>
+
+          <article class="product-card" data-category="textile">
+            <div class="product-image-wrap">
+              <button class="wishlist" type="button" aria-label="Add Woven Cushion to wishlist">♡</button>
+              <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=85" alt="Neutral woven cushions in a calm interior" />
+              <button class="quick-add" type="button" data-name="Woven Cushion" data-price="64">Quick add</button>
+            </div>
+            <div class="product-info"><div><h3>Woven Cushion</h3><p>Organic cotton & wool</p></div><span>$64</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="story" id="story">
+        <p class="eyebrow">Our philosophy</p>
+        <blockquote>“We believe the things we live with should be useful, beautiful, and made with respect.”</blockquote>
+        <a class="text-link" href="#">Read our story <span>↗</span></a>
+      </section>
+    </main>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+      <div class="cart-header"><h2>Your bag</h2><button type="button" id="closeCart" aria-label="Close bag">×</button></div>
+      <div class="cart-items" id="cartItems"><p class="empty-cart">Your bag is currently empty.</p></div>
+      <div class="cart-footer"><div><span>Subtotal</span><strong id="cartSubtotal">$0</strong></div><button type="button">Checkout</button></div>
+    </aside>
+    <div class="overlay" id="overlay"></div>
+
+    <div class="search-panel" id="searchPanel" aria-hidden="true">
+      <button type="button" id="closeSearch" aria-label="Close search">×</button>
+      <label for="searchInput">What are you looking for?</label>
+      <input id="searchInput" type="search" placeholder="Search Morrow" />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
